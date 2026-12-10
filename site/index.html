@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#050b12">
+  <meta name="description" content="SportCam — narzędzia do telemetrii wideo, porównywania nagrań z kamer sportowych oraz oceny jakości kompresji.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="SportCam — zobacz więcej w swoich nagraniach">
+  <meta property="og:description" content="SportCamHUD · SportCamComparator · SportCamEvaluator. Trzy narzędzia dla materiału z kamer sportowych.">
+  <meta property="og:image" content="assets/share.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+  <title>SportCam — telemetria, porównywanie i analiza jakości wideo</title>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Przejdź do treści</a>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a class="brand" href="#top" aria-label="SportCam — strona główna">
+        <svg class="brand-symbol" viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M8 29a18 18 0 0 1 30-13" stroke="#68e4fc" stroke-width="4" stroke-linecap="round"/><path d="M12 38a18 18 0 0 0 29-14" stroke="#ff973c" stroke-width="4" stroke-linecap="round"/><path d="M21 19h8l5 5-5 5h-8l-5-5 5-5Z" stroke="#b8f6ff" stroke-width="2.5"/></svg>
+        <span>Sport<span class="brand-accent">Cam</span></span>
+      </a>
+      <nav class="main-nav" id="main-nav" aria-label="Nawigacja główna">
+        <a href="#products" data-i18n="navProducts">Produkty</a>
+        <a href="#workflow" data-i18n="navWorkflow">Jak to działa</a>
+        <a href="#technology" data-i18n="navTechnology">Technologie</a>
+        <a href="#faq" data-i18n="navFaq">FAQ</a>
+      </nav>
+      <div class="nav-actions">
+        <div class="language-switch" role="group" aria-label="Language / Język">
+          <button type="button" data-lang="pl" aria-label="Polski" aria-pressed="true">PL</button>
+          <button type="button" data-lang="en" aria-label="English" aria-pressed="false">EN</button>
+        </div>
+        <a class="nav-social" href="https://github.com/malcerz" target="_blank" rel="noopener noreferrer" aria-label="GitHub SportCam" title="GitHub">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.55.1.76-.24.76-.54v-2.05c-3.1.67-3.76-1.31-3.76-1.31-.51-1.29-1.24-1.63-1.24-1.63-1.02-.7.08-.68.08-.68 1.13.08 1.73 1.16 1.73 1.16 1 .17.77 1.44 3.2.97.1-.73.39-1.23.71-1.52-2.47-.28-5.08-1.24-5.08-5.51 0-1.22.44-2.22 1.16-3.01-.12-.28-.5-1.42.11-2.96 0 0 .95-.3 3.05 1.15A10.6 10.6 0 0 1 12 6.2c.94 0 1.88.13 2.76.37 2.1-1.45 3.04-1.15 3.04-1.15.61 1.54.23 2.68.12 2.96.72.79 1.15 1.79 1.15 3.01 0 4.28-2.62 5.22-5.1 5.5.4.35.76 1.04.76 2.1v3c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z"/></svg>
+        </a>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Otwórz menu" aria-expanded="false" aria-controls="main-nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-noise" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy" data-reveal>
+          <div class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="heroEyebrow">JEDEN EKOSYSTEM. TRZY NARZĘDZIA.</span></div>
+          <h1 id="hero-title"><span data-i18n="heroTitle1">Zobacz więcej.</span><br><span class="gradient-line" data-i18n="heroTitle2">Porównuj lepiej.</span><br><span data-i18n="heroTitle3">Mierz jakość.</span></h1>
+          <p class="hero-lead" data-i18n="heroDesc">Od surowego nagrania do szczegółowej analizy. Telemetria, synchronizacja wielu kamer i ocena kompresji — zaprojektowane z myślą o kamerach sportowych.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#products"><span data-i18n="discover">Odkryj aplikacje</span><span aria-hidden="true">↗</span></a>
+            <a class="btn btn-secondary" href="https://github.com/malcerz" target="_blank" rel="noopener noreferrer"><span data-i18n="githubProjects">Projekty na GitHub</span><span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero-metrics" aria-label="Główne obszary SportCam">
+            <span><i class="dot cyan"></i> <span data-i18n="metricTelemetry">Telemetria GPS</span></span>
+            <span><i class="dot orange"></i> <span data-i18n="metricMulticam">Synchronizacja kamer</span></span>
+            <span><i class="dot green"></i> <span data-i18n="metricQuality">Analiza kompresji</span></span>
+          </div>
+        </div>
+        <div class="hero-art" data-reveal>
+          <div class="orb-halo"></div>
+          <img src="assets/sportcam-emblem-small.webp" srcset="assets/sportcam-emblem-small.webp 720w, assets/sportcam-emblem.webp 2048w" sizes="(max-width: 850px) 88vw, 560px" width="2048" height="2048" alt="SportCam — neonowe logo z wskaźnikiem HUD, komparatorem i analizą jakości" fetchpriority="high">
+          <div class="floating-chip chip-left"><span class="pulse-dot"></span> GPS / FIT / GPX</div>
+          <div class="floating-chip chip-right">H.265 <span class="chip-divider">/</span> AV1</div>
+        </div>
+      </div>
+      <div class="hero-bottom container"><span data-i18n="heroBottom">NARZĘDZIA DLA TWÓRCÓW I PASJONATÓW WIDEO</span><a href="#products" aria-label="Przewiń do produktów">↓</a></div>
+    </section>
+
+    <section class="section products-section" id="products" aria-labelledby="products-title">
+      <div class="container">
+        <div class="section-heading" data-reveal>
+          <div><div class="eyebrow"><span class="eyebrow-line"></span> <span data-i18n="sectionOne">01 / EKOSYSTEM</span></div><h2 id="products-title" data-i18n="productsTitle">Trzy perspektywy.<br>Jedno nagranie.</h2></div>
+          <p data-i18n="productsLead">Każda aplikacja rozwiązuje inny problem. Razem tworzą zestaw narzędzi do pracy z materiałem z kamer sportowych.</p>
+        </div>
+        <div class="product-grid">
+          <article class="product-card product-hud" data-reveal>
+            <div class="product-topline"><span>01 / TELEMETRY</span><span class="card-led"></span></div>
+            <div class="product-picture"><img src="assets/hud-showcase.webp" width="622" height="676" loading="lazy" alt="SportCamHUD: rowerzysta z wizualizacją parametrów jazdy"><span class="picture-glow"></span></div>
+            <div class="product-body"><span class="product-kicker" data-i18n="hudTag">DANE W RUCHU</span><h3>SportCam<span>HUD</span></h3><p data-i18n="hudCardDesc">Ożyw swoje nagrania. Dodaj prędkość, trasę, kompas i telemetrię bezpośrednio do obrazu.</p><div class="tag-row"><span>GPS / FIT / GPX</span><span>GPMF</span><span>GPU</span></div><a class="card-link" href="#hud"><span data-i18n="learnMore">Poznaj możliwości</span><span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="product-card product-comparator" data-reveal>
+            <div class="product-topline"><span>02 / MULTI-CAM</span><span class="card-led"></span></div>
+            <div class="product-picture"><img src="assets/comparator-showcase.webp" width="712" height="669" loading="lazy" alt="SportCamComparator: porównywanie obrazów z dwóch kamer"><span class="picture-glow"></span></div>
+            <div class="product-body"><span class="product-kicker" data-i18n="comparatorTag">JEDEN MOMENT. DWA UJĘCIA.</span><h3>SportCam<span>Comparator</span></h3><p data-i18n="comparatorCardDesc">Zsynchronizuj dwa nagrania, oglądaj je obok siebie i eksportuj wspólny materiał.</p><div class="tag-row"><span>SYNC</span><span>D3D11</span><span>HDR / HLG</span></div><a class="card-link" href="#comparator"><span data-i18n="learnMore">Poznaj możliwości</span><span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="product-card product-evaluator" data-reveal>
+            <div class="product-topline"><span>03 / VIDEO QUALITY</span><span class="card-led"></span></div>
+            <div class="product-picture"><img src="assets/evaluator-showcase.webp" width="602" height="690" loading="lazy" alt="SportCamEvaluator: wykresy jakości i analiza artefaktów kompresji"><span class="picture-glow"></span></div>
+            <div class="product-body"><span class="product-kicker" data-i18n="evaluatorTag">LICZBY ZAMIAST DOMYSŁÓW</span><h3>SportCam<span>Evaluator</span></h3><p data-i18n="evaluatorCardDesc">Analizuj jakość kompresji, zmienność QP, banding i złożoność obrazu bez pliku źródłowego.</p><div class="tag-row"><span>QP</span><span>SI / TI</span><span>CAMBI</span></div><a class="card-link" href="#evaluator"><span data-i18n="learnMore">Poznaj możliwości</span><span aria-hidden="true">↗</span></a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="brand-banner-section" aria-label="SportCam — wszystkie trzy narzędzia">
+      <div class="container" data-reveal>
+        <figure class="brand-banner"><img src="assets/sportcam-ecosystem.webp" width="2048" height="753" alt="SportCamHUD, SportCamComparator oraz SportCamEvaluator — trzy aplikacje w jednej grafice" loading="lazy"><figcaption><span class="banner-led"></span> <span data-i18n="ecosystemCaption">SPORTCAM / VIDEO TOOLKIT</span></figcaption></figure>
+      </div>
+    </section>
+
+    <section class="section detail-section" id="hud" aria-labelledby="hud-title">
+      <div class="container feature-layout">
+        <div class="feature-art hud-art" data-reveal>
+          <div class="feature-art-label"><span class="crosshair">⊕</span> GPS SIGNAL <span class="signal-bars">▂▄▆█</span></div>
+          <img src="assets/hud-showcase.webp" width="622" height="676" loading="lazy" alt="SportCamHUD — przykładowy film rowerowy z telemetrią">
+          <div class="art-footer"><span>FIT / GPX / GPMF</span><span>HUD OVERLAY</span></div>
+        </div>
+        <div class="feature-copy" data-reveal>
+          <div class="eyebrow"><span class="eyebrow-line"></span> <span data-i18n="hudOverline">01 / SPORTCAMHUD</span></div>
+          <h2 id="hud-title"><span data-i18n="hudTitle1">Twoja trasa.</span><br><span class="color-cyan" data-i18n="hudTitle2">W każdym kadrze.</span></h2>
+          <p data-i18n="hudDetail">Zmień zwykły film w zapis pełen danych. Łącz telemetrię z kamery i zewnętrzne pliki GPS, dobieraj układ wskaźników, a następnie eksportuj materiał z nałożonym HUD-em.</p>
+          <ul class="feature-list">
+            <li><span class="feature-check">↗</span><span data-i18n="hudBullet1">Dane z FIT, GPX i telemetrii kamery, w tym GoPro GPMF</span></li>
+            <li><span class="feature-check">↗</span><span data-i18n="hudBullet2">Prędkość, czas, wysokość, mapa trasy i kompas</span></li>
+            <li><span class="feature-check">↗</span><span data-i18n="hudBullet3">Personalizacja wyglądu i położenia wskaźników</span></li>
+            <li><span class="feature-check">↗</span><span data-i18n="hudBullet4">Sprzętowo przyspieszony rendering na obsługiwanych GPU</span></li>
+          </ul>
+          <div class="feature-links"><a class="btn btn-outline cyan-outline" href="https://github.com/malcerz/SportCamHUD/releases/download/portable-1.18.0-644463fa6d40ca1d1307f7276bb3d30a275d6026/SportCamHUD-1.18.0-win64.exe"><span data-i18n="hudDownload">Pobierz SportCamHUD 1.18.0 (.exe)</span> ↓</a><a class="btn btn-outline cyan-outline" href="https://github.com/malcerz/SportCamHUD/releases/latest"><span data-i18n="hudRelease">Najnowsze wydanie na GitHubie</span> ↗</a><a class="btn btn-outline cyan-outline" href="https://www.facebook.com/profile.php?id=61595353379768" target="_blank" rel="noopener noreferrer"><span data-i18n="followUpdates">Aktualności projektu</span> ↗</a><span class="muted-note" data-i18n="hudSourceNote">Windows 11 (64-bit) · plik samorozpakowujący</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section detail-section detail-alt" id="comparator" aria-labelledby="comparator-title">
+      <div class="container feature-layout">
+        <div class="feature-art comparator-art" data-reveal>
+          <div class="feature-art-label"><span class="crosshair">⊕</span> A/B VIDEO SYNC <span class="signal-bars">▂▄▆█</span></div>
+          <img src="assets/comparator-showcase.webp" width="712" height="669" loading="lazy" alt="SportCamComparator — podgląd dwóch zsynchronizowanych kamer">
+          <div class="art-footer"><span>MULTI-CAM</span><span>GPU EXPORT</span></div>
+        </div>
+        <div class="feature-copy" data-reveal>
+          <div class="eyebrow"><span class="eyebrow-line"></span> <span data-i18n="comparatorOverline">02 / SPORTCAMCOMPARATOR</span></div>
+          <h2 id="comparator-title"><span data-i18n="comparatorTitle1">Dwie kamery.</span><br><span class="color-orange" data-i18n="comparatorTitle2">Jeden punkt odniesienia.</span></h2>
+          <p data-i18n="comparatorDetail">Porównuj nagrania tej samej sceny bez żmudnego montażu. Synchronizuj materiały, kontroluj prędkość odtwarzania i przygotowuj wspólny film porównawczy.</p>
+          <ul class="feature-list">
+            <li><span class="feature-check">↗</span><span data-i18n="comparatorBullet1">Podgląd obok siebie lub góra–dół</span></li>
+            <li><span class="feature-check">↗</span><span data-i18n="comparatorBullet2">Synchronizacja na podstawie audio i korekta ręczna</span></li>
+            <li><span class="feature-check">↗</span><span data-i18n="comparatorBullet3">Obsługa telemetrii, nakładek i materiałów HDR/HLG</span></li>
+            <li><span class="feature-check">↗</span><span data-i18n="comparatorBullet4">Ścieżki eksportu GPU NVIDIA, AMD i Intel; awaryjnie CPU</span></li>
+          </ul>
+          <div class="feature-links"><a class="btn btn-outline orange-outline" href="https://github.com/malcerz/SportCamComparator" target="_blank" rel="noopener noreferrer"><span data-i18n="viewSource">Zobacz kod na GitHub</span> ↗</a></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section detail-section" id="evaluator" aria-labelledby="evaluator-title">
+      <div class="container feature-layout">
+        <div class="feature-art evaluator-art" data-reveal>
+          <div class="feature-art-label"><span class="crosshair">⊕</span> QUALITY ANALYSIS <span class="signal-bars">▂▄▆█</span></div>
+          <img src="assets/evaluator-showcase.webp" width="602" height="690" loading="lazy" alt="SportCamEvaluator — zestawienie jakości, wykresów i błędów kompresji">
+          <div class="art-footer"><span>QP / SI / TI / CAMBI</span><span>0—100</span></div>
+        </div>
+        <div class="feature-copy" data-reveal>
+          <div class="eyebrow"><span class="eyebrow-line"></span> <span data-i18n="evaluatorOverline">03 / SPORTCAMEVALUATOR</span></div>
+          <h2 id="evaluator-title"><span data-i18n="evaluatorTitle1">Jakość obrazu.</span><br><span class="color-green" data-i18n="evaluatorTitle2">W liczbach.</span></h2>
+          <p data-i18n="evaluatorDetail">Oceniaj ślady kompresji H.264, H.265, AV1 i VP9 bez dostępu do oryginalnego nagrania. Wynik 0–100 łączy analizę kwantyzacji, złożoności sceny i widocznego bandingu.</p>
+          <ul class="feature-list">
+            <li><span class="feature-check">↗</span><span data-i18n="evaluatorBullet1">QP klatek, struktura GOP, rozmiary ramek i bity na piksel</span></li>
+            <li><span class="feature-check">↗</span><span data-i18n="evaluatorBullet2">SI/TI do określania złożoności scen i ruchu</span></li>
+            <li><span class="feature-check">↗</span><span data-i18n="evaluatorBullet3">CAMBI do wykrywania bandingu, wykresy i eksport wyników</span></li>
+            <li><span class="feature-check">↗</span><span data-i18n="evaluatorBullet4">Tryby szybki, zrównoważony i dokładny</span></li>
+          </ul>
+          <p class="science-note"><span class="note-star">i</span><span data-i18n="evaluatorCaveat">Wynik jest autorską oceną heurystyczną, nie oficjalną metryką VMAF ani uniwersalnym pomiarem jakości obrazu.</span></p>
+          <div class="feature-links"><a class="btn btn-outline green-outline" href="https://github.com/malcerz/SportCamEvaluator" target="_blank" rel="noopener noreferrer"><span data-i18n="viewSource">Zobacz kod na GitHub</span> ↗</a></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section workflow-section" id="workflow" aria-labelledby="workflow-title">
+      <div class="container">
+        <div class="center-heading" data-reveal><div class="eyebrow"><span class="eyebrow-line"></span> <span data-i18n="sectionTwo">02 / WORKFLOW</span></div><h2 id="workflow-title" data-i18n="workflowTitle">Pełniejszy obraz nagrania.</h2><p data-i18n="workflowDesc">Od trasy i parametrów jazdy, przez ujęcia z wielu kamer, po świadomą ocenę kompresji.</p></div>
+        <div class="workflow-grid">
+          <div class="workflow-step" data-reveal><div class="step-number">01 <span>↗</span></div><div class="step-icon"><svg viewBox="0 0 70 70" fill="none" aria-hidden="true"><circle cx="35" cy="35" r="26" stroke="currentColor" stroke-width="2"/><path d="M18 46l10-11 9 5 13-18" stroke="currentColor" stroke-width="3"/><path d="M44 22h6v6" stroke="currentColor" stroke-width="2"/></svg></div><h3 data-i18n="workStep1Title">Dodaj kontekst</h3><p data-i18n="workStep1Desc">Pokaż na filmie trasę, prędkość i parametry z GPS oraz czujników.</p><span class="step-product">SportCamHUD</span></div>
+          <div class="workflow-step" data-reveal><div class="step-number">02 <span>↗</span></div><div class="step-icon"><svg viewBox="0 0 70 70" fill="none" aria-hidden="true"><rect x="9" y="20" width="24" height="29" rx="3" stroke="currentColor" stroke-width="2"/><rect x="37" y="20" width="24" height="29" rx="3" stroke="currentColor" stroke-width="2"/><path d="M20 34h31" stroke="currentColor" stroke-width="2" stroke-dasharray="3 4"/></svg></div><h3 data-i18n="workStep2Title">Zestaw ujęcia</h3><p data-i18n="workStep2Desc">Porównaj ten sam moment z dwóch kamer i wyeksportuj wspólny film.</p><span class="step-product">SportCamComparator</span></div>
+          <div class="workflow-step" data-reveal><div class="step-number">03 <span>↗</span></div><div class="step-icon"><svg viewBox="0 0 70 70" fill="none" aria-hidden="true"><rect x="9" y="17" width="52" height="36" rx="3" stroke="currentColor" stroke-width="2"/><path d="M16 43l11-9 8 4 11-15 9 8" stroke="currentColor" stroke-width="3"/></svg></div><h3 data-i18n="workStep3Title">Zbadaj jakość</h3><p data-i18n="workStep3Desc">Sprawdź, jak kompresja wpływa na obraz — bez pliku referencyjnego.</p><span class="step-product">SportCamEvaluator</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section technology-section" id="technology" aria-labelledby="technology-title">
+      <div class="container technology-layout">
+        <div data-reveal><div class="eyebrow"><span class="eyebrow-line"></span> <span data-i18n="sectionThree">03 / POD MASKĄ</span></div><h2 id="technology-title" data-i18n="technologyTitle">Technologia ma działać.<br>Nie przeszkadzać.</h2><p class="technology-lead" data-i18n="technologyDesc">SportCam powstaje z myślą o pracy z wymagającymi plikami wideo, zaawansowanej telemetrii i wykorzystaniu dostępnych możliwości sprzętu.</p><a class="text-link" href="https://github.com/malcerz" target="_blank" rel="noopener noreferrer"><span data-i18n="seeDevelopment">Zobacz rozwój projektów</span> <span aria-hidden="true">↗</span></a></div>
+        <div class="tech-board" data-reveal>
+          <div class="tech-board-head"><span>SPORTCAM / TECH STACK</span><span class="tech-status"><i></i> <span data-i18n="activeDevelopment">AKTYWNY ROZWÓJ</span></span></div>
+          <div class="tech-row"><span data-i18n="techData">Dane i synchronizacja</span><strong>FIT · GPX · GPMF · GPS</strong></div>
+          <div class="tech-row"><span data-i18n="techCodecs">Kodeki w ekosystemie</span><strong>H.264 · HEVC · AV1 · VP9</strong></div>
+          <div class="tech-row"><span data-i18n="techGpu">Przetwarzanie wideo</span><strong>FFmpeg · D3D11 · GPU</strong></div>
+          <div class="tech-row"><span data-i18n="techMetrics">Analiza kompresji</span><strong>QP · SI/TI · CAMBI</strong></div>
+          <div class="tech-board-footer"><span>WINDOWS / DESKTOP</span><span data-i18n="hardwareNote">Obsługa zależna od konfiguracji sprzętowej</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section faq-section" id="faq" aria-labelledby="faq-title">
+      <div class="container faq-layout">
+        <div data-reveal><div class="eyebrow"><span class="eyebrow-line"></span> <span data-i18n="sectionFour">04 / WARTO WIEDZIEĆ</span></div><h2 id="faq-title" data-i18n="faqTitle">Najczęstsze pytania</h2><p class="faq-intro" data-i18n="faqLead">Najważniejsze informacje przed rozpoczęciem pracy z narzędziami SportCam.</p></div>
+        <div class="faq-list" data-reveal>
+          <details><summary><span data-i18n="faqQ1">Czy wszystkie aplikacje działają na Windows?</span><span class="faq-plus" aria-hidden="true">+</span></summary><p data-i18n="faqA1">To projekty desktopowe rozwijane przede wszystkim dla Windows. Konkretne wymagania zależą od programu oraz wybranej metody przetwarzania wideo.</p></details>
+          <details><summary><span data-i18n="faqQ2">Czy SportCamEvaluator potrzebuje filmu źródłowego?</span><span class="faq-plus" aria-hidden="true">+</span></summary><p data-i18n="faqA2">Nie. Ocenia ślady kompresji w samym pliku. Wynik ma charakter heurystyczny; nie należy utożsamiać go z VMAF ani traktować jako pomiaru wszystkich aspektów jakości obrazu.</p></details>
+          <details><summary><span data-i18n="faqQ3">Czy akceleracja GPU zawsze działa tak samo?</span><span class="faq-plus" aria-hidden="true">+</span></summary><p data-i18n="faqA3">Nie. Dostępne dekodery, enkodery i formaty zależą od karty graficznej, sterownika, kodeka i aplikacji. Poszczególne programy udostępniają różne ścieżki przetwarzania.</p></details>
+          <details><summary><span data-i18n="faqQ4">Gdzie znaleźć kod i informacje o nowych wersjach?</span><span class="faq-plus" aria-hidden="true">+</span></summary><p data-i18n="faqA4">Kod wszystkich trzech aplikacji jest dostępny na GitHubie. Wersję SportCamHUD na Windows 11 można pobrać z sekcji SportCamHUD na tej stronie. Aktualności projektu znajdziesz na Facebooku.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-section" id="community">
+      <div class="container"><div class="cta-panel" data-reveal>
+        <div class="cta-rays" aria-hidden="true"></div>
+        <div class="eyebrow"><span class="eyebrow-line"></span> <span data-i18n="ctaEyebrow">DOŁĄCZ DO PROJEKTU</span></div>
+        <h2 data-i18n="ctaTitle">SportCam rozwija się dalej.</h2><p data-i18n="ctaDesc">Obserwuj postępy, nowe funkcje, testy wydajności i kolejne wydania aplikacji.</p>
+        <div class="cta-actions"><a class="btn btn-primary" href="https://www.facebook.com/profile.php?id=61595353379768" target="_blank" rel="noopener noreferrer"><span data-i18n="facebookButton">Obserwuj na Facebooku</span> ↗</a><a class="btn btn-secondary" href="https://github.com/malcerz" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
+      </div></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand"><a class="brand" href="#top"><svg class="brand-symbol" viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M8 29a18 18 0 0 1 30-13" stroke="#68e4fc" stroke-width="4" stroke-linecap="round"/><path d="M12 38a18 18 0 0 0 29-14" stroke="#ff973c" stroke-width="4" stroke-linecap="round"/><path d="M21 19h8l5 5-5 5h-8l-5-5 5-5Z" stroke="#b8f6ff" stroke-width="2.5"/></svg><span>Sport<span class="brand-accent">Cam</span></span></a><p data-i18n="footerTagline">Więcej danych. Więcej perspektyw. Lepsze decyzje o jakości wideo.</p></div>
+      <div class="footer-column"><h3 data-i18n="footerProjects">PROJEKTY</h3><a href="#hud">SportCamHUD</a><a href="#comparator">SportCamComparator</a><a href="#evaluator">SportCamEvaluator</a></div>
+      <div class="footer-column"><h3 data-i18n="footerLinks">LINKI</h3><a href="https://github.com/malcerz" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://www.facebook.com/profile.php?id=61595353379768" target="_blank" rel="noopener noreferrer">Facebook ↗</a><a href="privacy.html" data-i18n="privacyLink">Prywatność</a></div>
+    </div>
+    <div class="container footer-bottom"><span>© <span id="copyright-year">2026</span> SportCam.</span><span data-i18n="footerMade">Stworzone z pasji do obrazu i technologii.</span><a href="#top" data-i18n="backToTop">Do góry ↑</a></div>
+  </footer>
+</body>
+</html>
