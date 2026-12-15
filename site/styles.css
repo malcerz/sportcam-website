@@ -255,3 +255,29 @@ p{color:var(--muted)}
   *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}
   .js [data-reveal]{opacity:1;transform:none}
 }
+
+/* Keep the entire exported frame and both camera views visible. */
+.capture {
+  display: block;
+  cursor: zoom-in;
+}
+.product-picture .capture {
+  height: 100%;
+}
+.product-picture .capture img {
+  object-fit: contain;
+  object-position: center;
+  filter: none;
+  transform: none;
+}
+.capture + .picture-glow {
+  display: none;
+}
+.feature-art .capture img {
+  display: block;
+  height: auto;
+}
+.capture:focus-visible {
+  outline: 3px solid var(--cyan);
+  outline-offset: -3px;
+}
