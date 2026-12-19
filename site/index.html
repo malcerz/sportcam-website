@@ -33,6 +33,7 @@
         <a href="#indicators" data-i18n="navIndicators">Wskaźniki</a>
         <a href="#android" data-i18n="navAndroid">Android</a>
         <a href="#gpu" data-i18n="navGpu">GPU</a>
+        <a href="#ecosystem" data-i18n="navTools">Narzędzia</a>
         <a href="#faq" data-i18n="navFaq">FAQ</a>
         <a class="nav-download" href="#download" data-i18n="navDownload">Pobierz</a>
       </nav>
@@ -517,27 +518,77 @@
         <div class="section-head" data-reveal>
           <div class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="ecoEyebrow">09 / EKOSYSTEM SPORTCAM</span></div>
           <h2 id="eco-title"><span data-i18n="ecoTitle1">Więcej narzędzi</span> <span class="color-orange" data-i18n="ecoTitle2">dla nagrań z kamer sportowych.</span></h2>
+          <p data-i18n="ecoLead">Obok SportCamHUD powstają dwa kolejne darmowe programy dla Windows. Pierwszy zestawia dwa ujęcia tego samego momentu w jednym filmie. Drugi liczy, ile jakości zabrała kompresja.</p>
         </div>
-        <div class="eco-grid">
-          <article class="eco-card" data-reveal>
-            <a class="eco-img" href="assets/comparator-sync.jpg" target="_blank" rel="noopener"><img src="assets/comparator-sync.jpg" width="2104" height="2088" loading="lazy" alt="SportCamComparator — dwa nagrania w układzie góra–dół"></a>
-            <div class="eco-body">
-              <span class="eco-kicker" data-i18n="compKicker">JEDEN MOMENT. DWA UJĘCIA.</span>
-              <h3>SportCam<span class="color-orange">Comparator</span></h3>
-              <p data-i18n="compDesc">Zsynchronizuj dwa nagrania tej samej sceny (automatycznie po dźwięku lub ręcznie), oglądaj obok siebie albo góra–dół i wyeksportuj wspólny film. Obsługa HDR/HLG i eksport GPU NVIDIA, AMD i Intel.</p>
-              <a class="text-link" href="https://github.com/malcerz/SportCamComparator" target="_blank" rel="noopener noreferrer"><span data-i18n="viewSource">Zobacz na GitHub</span> ↗</a>
+
+        <article class="prod prod-comparator" id="comparator" aria-labelledby="comp-title" data-reveal>
+          <div class="prod-media">
+            <a class="prod-shot" href="assets/comparator-sync.jpg" target="_blank" rel="noopener"><img src="assets/comparator-sync.jpg" width="2104" height="2088" loading="lazy" alt="SportCamComparator — dwa nagrania w układzie góra–dół"></a>
+            <div class="prod-stats">
+              <div><strong>2</strong><span data-i18n="compS1">nagrania w jednym kadrze</span></div>
+              <div><strong>3</strong><span data-i18n="compS2">formaty telemetrii z kamer</span></div>
+              <div><strong>4</strong><span data-i18n="compS3">ścieżki eksportu</span></div>
             </div>
-          </article>
-          <article class="eco-card" data-reveal>
-            <div class="eco-img"><img src="assets/evaluator-showcase.webp" width="602" height="690" loading="lazy" alt="SportCamEvaluator — wykresy jakości i analiza artefaktów kompresji"></div>
-            <div class="eco-body">
-              <span class="eco-kicker" data-i18n="evalKicker">LICZBY ZAMIAST DOMYSŁÓW</span>
-              <h3>SportCam<span class="color-green">Evaluator</span></h3>
-              <p data-i18n="evalDesc">Oceń ślady kompresji H.264, H.265, AV1 i VP9 bez oryginalnego nagrania: QP klatek, struktura GOP, złożoność SI/TI i banding CAMBI w jednym wyniku 0–100 (autorska heurystyka, nie VMAF).</p>
-              <a class="text-link" href="https://github.com/malcerz/SportCamEvaluator" target="_blank" rel="noopener noreferrer"><span data-i18n="viewSource">Zobacz na GitHub</span> ↗</a>
+          </div>
+          <div class="prod-copy">
+            <div class="prod-status"><span class="pulse-dot"></span><span data-i18n="compStatus">WYDANIE 1.1.0 · LICENCJA MIT</span></div>
+            <span class="eco-kicker" data-i18n="compKicker">JEDEN MOMENT. DWA UJĘCIA.</span>
+            <h3 id="comp-title">SportCam<span class="color-orange">Comparator</span></h3>
+            <p class="prod-lead" data-i18n="compLead">Dwie kamery na jednym rowerze, dwóch zawodników na tym samym zjeździe albo ta sama trasa przejechana dwa razy. SportCamComparator odtwarza oba nagrania jednocześnie, synchronizuje je i eksportuje jeden film porównawczy z telemetrią i nakładkami.</p>
+            <ul class="check-list two-col">
+              <li><span class="check" aria-hidden="true"></span><span data-i18n="compB1">Podgląd obok siebie lub góra–dół z dopasowaniem proporcji i marginesów</span></li>
+              <li><span class="check" aria-hidden="true"></span><span data-i18n="compB2">AutoSync po dźwięku i ręczna korekta przesunięcia</span></li>
+              <li><span class="check" aria-hidden="true"></span><span data-i18n="compB3">Regulacja prędkości odtwarzania obu nagrań</span></li>
+              <li><span class="check" aria-hidden="true"></span><span data-i18n="compB4">Natywna telemetria GoPro GPMF, DJI Osmo Action 4/5/6 i Insta360 Ace Pro</span></li>
+              <li><span class="check" aria-hidden="true"></span><span data-i18n="compB5">Nakładki telemetrii w podglądzie i w gotowym filmie</span></li>
+              <li><span class="check" aria-hidden="true"></span><span data-i18n="compB6">Podgląd eksportu na żywo w oknie programu</span></li>
+              <li><span class="check" aria-hidden="true"></span><span data-i18n="compB7">Eksport D3D11 Zero-Copy: 10-bit P010, HLG/BT.2020 i obrót bez kopiowania klatek przez CPU</span></li>
+              <li><span class="check" aria-hidden="true"></span><span data-i18n="compB8">Kodowanie sprzętowe NVIDIA (Modern i Legacy), AMD AMF i Intel QSV; CPU jako ścieżka awaryjna</span></li>
+            </ul>
+            <div class="spec-row"><span>Windows 10/11 x64</span><span>Portable ZIP</span><span>HEVC Main10</span><span>HDR / HLG</span><span>AutoSync</span></div>
+            <div class="prod-actions">
+              <a class="btn btn-secondary" href="https://github.com/malcerz/SportCamComparator/releases/latest" target="_blank" rel="noopener noreferrer"><span data-i18n="compDownload">Pobierz najnowsze wydanie</span> <span aria-hidden="true">↗</span></a>
+              <a class="btn btn-ghost" href="https://github.com/malcerz/SportCamComparator" target="_blank" rel="noopener noreferrer"><span data-i18n="viewSource">Zobacz na GitHub</span> <span aria-hidden="true">↗</span></a>
             </div>
-          </article>
-        </div>
+          </div>
+        </article>
+
+        <article class="prod prod-evaluator reverse" id="evaluator" aria-labelledby="eval-title" data-reveal>
+          <div class="prod-media">
+            <div class="prod-shot"><img src="assets/evaluator-showcase.webp" width="602" height="690" loading="lazy" alt="SportCamEvaluator — wykresy jakości i analiza artefaktów kompresji"></div>
+            <div class="score-scale" aria-label="Skala oceny SportCamEvaluator">
+              <div class="sc sc1"><b>90+</b><span data-i18n="sc1">doskonała</span></div>
+              <div class="sc sc2"><b>75+</b><span data-i18n="sc2">bardzo dobra</span></div>
+              <div class="sc sc3"><b>60+</b><span data-i18n="sc3">dobra</span></div>
+              <div class="sc sc4"><b>40+</b><span data-i18n="sc4">przeciętna</span></div>
+              <div class="sc sc5"><b>20+</b><span data-i18n="sc5">słaba</span></div>
+              <div class="sc sc6"><b>&lt;20</b><span data-i18n="sc6">bardzo słaba</span></div>
+            </div>
+          </div>
+          <div class="prod-copy">
+            <div class="prod-status dev"><span class="pulse-dot"></span><span data-i18n="evalStatus">W PRODUKCJI · JESZCZE BEZ WYDANIA</span></div>
+            <span class="eco-kicker" data-i18n="evalKicker">LICZBY ZAMIAST DOMYSŁÓW</span>
+            <h3 id="eval-title">SportCam<span class="color-green">Evaluator</span></h3>
+            <p class="prod-lead" data-i18n="evalLead">Ile jakości zabrała kompresja? SportCamEvaluator odpowiada liczbą od 0 do 100 i nie potrzebuje do tego oryginalnego nagrania. Analizuje pliki H.264, H.265, AV1 i VP9 prosto z kamery, z telefonu albo po eksporcie. Przydaje się do porównania kamer, ustawień bitrate i enkoderów.</p>
+            <div class="metric-grid">
+              <div class="metric"><div class="metric-top"><b>QP</b><span data-i18n="evalW1">waga 70%</span></div><p data-i18n="evalM1">QP każdej klatki odczytany z nagłówków strumienia, bez dekodowania obrazu.</p></div>
+              <div class="metric"><div class="metric-top"><b>SI / TI</b><span data-i18n="evalW2">waga 30%</span></div><p data-i18n="evalM2">Złożoność sceny i ruchu według ITU-T P.910, która normalizuje bitrate względem treści.</p></div>
+              <div class="metric"><div class="metric-top"><b>CAMBI</b><span data-i18n="evalW3">kara</span></div><p data-i18n="evalM3">Wykrywanie bandingu w gradientach nieba i cieni (libvmaf).</p></div>
+              <div class="metric"><div class="metric-top"><b>GOP</b><span data-i18n="evalW4">kontekst</span></div><p data-i18n="evalM4">Typy i rozmiary ramek I/P/B, struktura GOP i bity na piksel.</p></div>
+            </div>
+            <ul class="check-list">
+              <li><span class="check green" aria-hidden="true"></span><span data-i18n="evalB1">Ocena w oknach 1 s: 75% średniej i 25% najgorszych 5% fragmentów, więc słabe momenty nie giną w średniej</span></li>
+              <li><span class="check green" aria-hidden="true"></span><span data-i18n="evalB2">Tryby Szybki, Zrównoważony i Dokładny</span></li>
+              <li><span class="check green" aria-hidden="true"></span><span data-i18n="evalB3">Automatyczny dobór dekodera (CPU, CUDA/NVDEC, D3D11VA) i liczby procesów, zapamiętywany dla danego sprzętu</span></li>
+              <li><span class="check green" aria-hidden="true"></span><span data-i18n="evalB4">Analiza wielu plików po kolei, wykresy, eksport wyników do JSON i tryb wsadowy z wiersza poleceń</span></li>
+              <li><span class="check green" aria-hidden="true"></span><span data-i18n="evalB5">Cache wyników: raz przeanalizowany plik nie wymaga ponownego liczenia</span></li>
+            </ul>
+            <p class="science-note"><span class="note-star">i</span><span data-i18n="evalCaveat">To autorska heurystyka skalibrowana względem VMAF, a nie oficjalna metryka. Nie mierzy ostrości optyki, ekspozycji ani szumu matrycy, dlatego kamery najlepiej porównywać na tej samej scenie.</span></p>
+            <div class="prod-actions">
+              <a class="btn btn-ghost" href="https://github.com/malcerz/SportCamEvaluator" target="_blank" rel="noopener noreferrer"><span data-i18n="evalFollow">Śledź rozwój na GitHub</span> <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
       </div>
     </section>
 
@@ -576,6 +627,7 @@
           <details><summary><span data-i18n="q7">Czy dźwięk jest zachowany i zsynchronizowany po wycięciach?</span><span class="faq-plus" aria-hidden="true">+</span></summary><p data-i18n="a7">Tak. Dźwięk pochodzi bezpośrednio z oryginalnego MP4 i jest dołączany w trakcie eksportu (LIVE MUX). Obraz, HUD i audio korzystają z tego samego planu cięć.</p></details>
           <details><summary><span data-i18n="q8">Jakie są wymagania?</span><span class="faq-plus" aria-hidden="true">+</span></summary><p data-i18n="a8">Windows 11 64-bit; dla szybkiego eksportu karta lub układ graficzny ze sprzętowym kodowaniem HEVC (NVIDIA, AMD lub Intel). Wersja mobilna wymaga Androida 8.0 lub nowszego; dostępne kodeki zależą od telefonu.</p></details>
           <details><summary><span data-i18n="q9">Jak aktualizować program?</span><span class="faq-plus" aria-hidden="true">+</span></summary><p data-i18n="a9">Nie musisz nic robić. Wersja Windows raz na dobę sprawdza GitHub Releases w tle i proponuje aktualizację, a wersja Android robi to samo przy uruchomieniu. Twoje układy, presety i ustawienia zostają zachowane.</p></details>
+          <details><summary><span data-i18n="q10">Czy SportCamEvaluator potrzebuje filmu źródłowego?</span><span class="faq-plus" aria-hidden="true">+</span></summary><p data-i18n="a10">Nie. Ocenia ślady kompresji w samym pliku. Wynik to heurystyka: nie należy go utożsamiać z VMAF ani traktować jako pomiaru wszystkich aspektów jakości obrazu. Program jest jeszcze w produkcji i nie ma oficjalnego wydania.</p></details>
         </div>
       </div>
     </section>
