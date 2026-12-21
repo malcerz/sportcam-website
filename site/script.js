@@ -187,7 +187,7 @@
     ctaDownload: 'Download for free', facebookButton: 'Follow on Facebook', coffee: 'Buy me a coffee',
 
     footerTagline: 'More data. More perspectives. Better videos from every ride.',
-    footerHud: 'SPORTCAMHUD', footerProjects: 'PROJECTS', footerLinks: 'LINKS', coffeeLink: 'Buy me a coffee ↗', privacyLink: 'Privacy',
+    footerHud: 'SPORTCAMHUD', footerProjects: 'PROJECTS', footerLinks: 'LINKS', coffeeLink: 'Buy me a coffee ↗', hudPrivacyLink: 'SportCamHUD - privacy', privacyLink: 'Privacy',
     footerMade: 'Built out of a passion for video and technology.', backToTop: 'Back to top ↑',
 
     legalEyebrow: 'ABOUT THIS WEBSITE', legalTitle: 'Privacy',
